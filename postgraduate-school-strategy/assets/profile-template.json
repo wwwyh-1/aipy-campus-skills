@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "profile": {"target_year": null, "degree_type": null, "major": null, "major_code": null, "undergraduate": {}, "scores": {}, "region_preferences": [], "target_tier": null, "risk_preference": null, "daily_minutes": null},
+  "school_cards": [],
+  "score_budget": {},
+  "knowledge": {},
+  "error_fingerprints": [],
+  "memory_debts": [],
+  "mock_exams": [],
+  "review_queue": []
+}

@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0",
+  "candidate": {"target_school": "", "major": "", "direction": "", "consent_to_save": false},
+  "source_files": [],
+  "evidence_claims": [],
+  "configuration": {"intensity": "standard", "weights": {"professional": 0.4, "project": 0.35, "english": 0.25}},
+  "turns": [],
+  "next_session_profile": {"must_retest": [], "variants": [], "cross_question_checks": []}
+}

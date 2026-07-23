@@ -1,0 +1,12 @@
+{
+  "name": "putonghua-speaking-coach",
+  "display_name": "普通话口语训练助手",
+  "version": "1.0.6",
+  "description": "普通话考试模拟与声纹训练教练，提供错音图谱、朗读材料、命题说话和迁移复测。",
+  "homepage": "",
+  "keywords": [
+    "skills",
+    "官方精选"
+  ],
+  "update_at": 1784544000000
+}

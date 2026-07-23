@@ -1,0 +1,6 @@
+{
+  "schema_version": "1.0",
+  "applicant": {"name": "", "university": "", "major": "", "graduation_year": "", "privacy_note": "Do not store sensitive identifiers unless explicitly authorized."},
+  "experiences": [{"id": "EXP-001", "period": {"start": "", "end": ""}, "organization": "", "title": "", "role": "", "objective": "", "actions": [], "methods": [], "outcomes": [], "metric_definition": "", "capability_signals": [], "research_links": [], "evidence_level": "E0", "sources": [{"file": "", "locator": "", "quote": ""}], "sensitivity": [], "open_questions": []}],
+  "targets": [], "confirmed_facts": [], "conflicts": []
+}

@@ -1,0 +1,4 @@
+interface:
+  default_prompt: "使用 $cet-study-coach 处理用户的四六级备考任务。首次欢迎和去重规则以 SKILL.md 为唯一依据。"
+  display_name: 四六级闭环备考教练
+  short_description: 能力雷达、错题DNA与遗忘复测驱动的自适应四六级教练

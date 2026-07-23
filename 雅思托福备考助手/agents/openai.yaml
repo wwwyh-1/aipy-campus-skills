@@ -1,0 +1,4 @@
+interface:
+  default_prompt: "使用 $ielts-toefl-coach 处理用户的雅思托福备考任务。首次欢迎和去重规则以 SKILL.md 为唯一依据。"
+  display_name: 雅思托福备考助手
+  short_description: 目标分差、证据账本和迁移复测驱动的雅思托福听说读写教练

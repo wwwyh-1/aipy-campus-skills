@@ -1,0 +1,9 @@
+{
+  "name": "university-competition-copilot",
+  "display_name": "大学生竞赛助手",
+  "version": "1.0.0",
+  "description": "面向大创、挑战杯、创新大赛的竞赛数字孪生、材料生成、一致性审计与红队答辩助手。",
+  "homepage": "",
+  "keywords": ["skills", "大学生竞赛", "大创", "挑战杯", "互联网+", "创新大赛", "商业计划书", "路演答辩"],
+  "update_at": 1784736000000
+}

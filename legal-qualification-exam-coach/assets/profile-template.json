@@ -1,0 +1,10 @@
+{
+  "exam_year": null,
+  "stage": "objective_or_subjective",
+  "exam_date": null,
+  "daily_minutes": null,
+  "level_by_subject": {},
+  "confusion_pairs": [],
+  "error_cases": [],
+  "review_queue": []
+}

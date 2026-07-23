@@ -1,0 +1,9 @@
+{
+  "name": "resume-internship-copilot",
+  "display_name": "简历与实习求职助手",
+  "version": "1.0.0",
+  "description": "解析多格式简历与岗位JD，生成证据驱动的匹配分析、岗位定制简历、面试债务和求职邮件。",
+  "homepage": "",
+  "keywords": ["skills", "简历优化", "实习求职", "JD匹配", "ATS", "求职邮件"],
+  "update_at": 1784649600000
+}

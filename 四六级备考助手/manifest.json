@@ -1,0 +1,12 @@
+{
+  "name": "cet-study-coach",
+  "display_name": "四六级备考助手",
+  "version": "0.0.4",
+  "description": "采用 CET 闭环教练系统提供能力诊断、学习计划、听读写译训练、错题归因与延迟复测。",
+  "homepage": "",
+  "keywords": [
+    "skills",
+    "官方精选"
+  ],
+  "update_at": 1784536800000
+}

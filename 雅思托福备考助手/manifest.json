@@ -1,0 +1,12 @@
+{
+  "name": "ielts-toefl-coach",
+  "display_name": "雅思托福备考助手",
+  "version": "1.0.3",
+  "description": "面向雅思与托福的目标分数型备考教练，支持动态备考计划、听说读写训练、口语模拟、作文批改、诊断性估分与迁移复测。",
+  "homepage": "",
+  "keywords": [
+    "skills",
+    "官方精选"
+  ],
+  "update_at": 1784534400000
+}

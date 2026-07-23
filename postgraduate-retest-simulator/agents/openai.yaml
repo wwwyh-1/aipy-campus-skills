@@ -1,0 +1,6 @@
+interface:
+  display_name: "考研复试模拟助手"
+  short_description: "从多格式简历取证到自适应追问、三席评分与复盘训练闭环"
+  default_prompt: "Use $postgraduate-retest-simulator to analyze my resume and run a realistic postgraduate retest interview."
+policy:
+  allow_implicit_invocation: true

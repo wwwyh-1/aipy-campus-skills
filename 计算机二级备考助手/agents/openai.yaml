@@ -1,0 +1,6 @@
+interface:
+  display_name: "计算机二级备考助手"
+  short_description: "用考点地图、操作判卷、代码尸检与错因复现训练计算机二级"
+  default_prompt: "使用 $computer-level2-coach 开始计算机二级备考诊断与训练。"
+policy:
+  allow_implicit_invocation: true

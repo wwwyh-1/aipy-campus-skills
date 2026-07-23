@@ -1,0 +1,9 @@
+{
+  "name": "course-research-scholar",
+  "display_name": "课程学习与论文科研助手",
+  "version": "1.0.0",
+  "description": "把课程知识图、可追溯题库、文献证据链和论文框架连成一体的学习科研工作台。",
+  "homepage": "",
+  "keywords": ["skills", "课程学习", "教材解析", "复习题", "文献检索", "论文框架", "文献综述", "知识图谱", "证据矩阵"],
+  "update_at": 1784736000000
+}

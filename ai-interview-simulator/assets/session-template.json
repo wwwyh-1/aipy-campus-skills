@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "candidate": {"target_role": "", "target_company": "", "consent_to_save": false},
+  "configuration": {"intensity": "standard", "weights": {"technical": 0.4, "project": 0.35, "hr": 0.25}},
+  "sources": [],
+  "turns": [],
+  "next_session_profile": []
+}

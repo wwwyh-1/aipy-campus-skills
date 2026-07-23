@@ -1,0 +1,6 @@
+interface:
+  display_name: "保研材料助手"
+  short_description: "从多格式经历取证到项目适配、多文书生成与全局一致性校验"
+  default_prompt: "Use $postgraduate-recommendation-materials to organize my experiences and draft tailored recommendation-based postgraduate application materials."
+policy:
+  allow_implicit_invocation: true

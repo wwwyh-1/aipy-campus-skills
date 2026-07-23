@@ -1,0 +1,10 @@
+{
+  "candidate": {"target_role": "", "consent_to_save": false},
+  "source_files": [],
+  "evidence_passport": [],
+  "jd_requirements": [],
+  "scores": {"evidence_match": null, "visibility": null, "hard_gate": "待确认"},
+  "claim_budget": [],
+  "interview_debt": [],
+  "version_dna": {"baseline": "", "target": "", "keywords_added": [], "keywords_removed": [], "changed_claims": []}
+}

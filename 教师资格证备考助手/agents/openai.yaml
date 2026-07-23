@@ -1,0 +1,6 @@
+interface:
+  display_name: "教师资格证备考助手"
+  short_description: "教资三科复习、简答模板、教学设计与结构化面试闭环训练助手"
+  default_prompt: "Use $teacher-qualification-coach to diagnose my 教师资格证备考短板 and start a targeted practice session."
+policy:
+  allow_implicit_invocation: true

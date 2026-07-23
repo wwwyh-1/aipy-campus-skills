@@ -1,0 +1,6 @@
+interface:
+  display_name: "大学生竞赛助手"
+  short_description: "竞赛选题、数字孪生、商业计划书、路演答辩与跨材料一致性审计"
+  default_prompt: "请使用 $university-competition-copilot 分析我的比赛规则和项目材料，建立竞赛数字孪生并给出晋级体检。"
+policy:
+  allow_implicit_invocation: true

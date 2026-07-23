@@ -1,0 +1,6 @@
+interface:
+  display_name: "校园招聘情报助手"
+  short_description: "多格式招聘信息取证、去重、截止预警、投递决策与行动整理"
+  default_prompt: "Use $campus-recruitment-intelligence to organize campus recruiting notices and build an actionable application tracker."
+policy:
+  allow_implicit_invocation: true

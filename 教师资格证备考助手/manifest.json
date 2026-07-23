@@ -1,0 +1,12 @@
+{
+  "name": "teacher-qualification-coach",
+  "display_name": "教师资格证备考助手",
+  "version": "1.0.0",
+  "description": "证据驱动的教资笔试与面试教练，支持三科复习、简答骨架、材料分析、教学设计及结构化面试追问模拟。",
+  "homepage": "",
+  "keywords": [
+    "skills",
+    "官方精选"
+  ],
+  "update_at": 1784563200000
+}

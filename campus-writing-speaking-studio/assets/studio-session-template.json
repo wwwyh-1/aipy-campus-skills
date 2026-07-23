@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0",
+  "scene": {"genre": "", "sender": "", "audience": "", "purpose": "", "channel": "", "deadline": ""},
+  "evidence_ledger": [],
+  "audience_twin": {"concerns": [], "objections": [], "desired_action": "", "tone": ""},
+  "consistency_keys": ["姓名", "组织", "日期", "时间", "地点", "人数", "预算", "截止", "联系人", "承诺"],
+  "rehearsal": {"target_seconds": null, "estimated_seconds": null, "focus": [], "next_drill": ""},
+  "consent_to_save": false
+}

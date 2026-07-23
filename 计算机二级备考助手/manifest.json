@@ -1,0 +1,12 @@
+{
+  "name": "computer-level2-coach",
+  "display_name": "计算机二级备考助手",
+  "version": "1.0.1",
+  "description": "面向全国计算机等级考试二级的闭环备考教练，支持 Office、WPS、Python、C 语言知识讲解、选择题、操作题、代码诊断与错因复练。",
+  "homepage": "",
+  "keywords": [
+    "skills",
+    "官方精选"
+  ],
+  "update_at": 1784544000000
+}

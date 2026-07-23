@@ -1,0 +1,6 @@
+interface:
+  display_name: "专升本备考规划助手"
+  short_description: "按省份考纲动态规划刷题、背诵、模考和复测"
+  default_prompt: "Use $top-up-exam-planner to build a province-specific study plan and start today's check-in."
+policy:
+  allow_implicit_invocation: true

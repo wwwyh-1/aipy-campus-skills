@@ -1,0 +1,9 @@
+{
+  "name": "top-up-exam-planner",
+  "display_name": "专升本备考规划助手",
+  "version": "1.0.0",
+  "description": "按省份考试口径、目标分差与掌握证据动态安排刷题、背诵、模考和每日打卡。",
+  "homepage": "",
+  "keywords": ["skills", "官方精选"],
+  "update_at": 1784563200000
+}

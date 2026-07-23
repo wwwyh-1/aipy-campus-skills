@@ -1,0 +1,4 @@
+interface:
+  display_name: "法律职业资格考试助手"
+  short_description: "法条坐标、案例采点、易混辨析与动态刷题一体化备考教练"
+  default_prompt: "Use $legal-qualification-exam-coach to diagnose my 法考基础 and create a staged study plan."

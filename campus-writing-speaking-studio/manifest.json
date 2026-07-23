@@ -1,0 +1,9 @@
+{
+  "name": "campus-writing-speaking-studio",
+  "display_name": "校园文书与演讲助手",
+  "version": "1.0.0",
+  "description": "面向校园文书与口头表达的证据账本、受众建模、一致性审计、可朗读性处理和训练助手。",
+  "homepage": "",
+  "keywords": ["skills", "校园文书", "申请书", "策划书", "通知", "总结", "演讲稿", "主持稿", "口才训练", "材料解析"],
+  "update_at": 1784736000000
+}

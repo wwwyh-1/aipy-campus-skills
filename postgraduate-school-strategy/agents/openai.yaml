@@ -1,0 +1,6 @@
+interface:
+  display_name: "考研择校与备考助手"
+  short_description: "院校证据卡、冲稳保校准与公共课专业课闭环训练助手"
+  default_prompt: "Use $postgraduate-school-strategy to analyze my school options and build an adaptive exam-prep plan."
+policy:
+  allow_implicit_invocation: true

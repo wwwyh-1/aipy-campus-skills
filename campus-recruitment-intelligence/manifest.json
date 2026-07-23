@@ -1,0 +1,9 @@
+{
+  "name": "campus-recruitment-intelligence",
+  "display_name": "校园招聘情报助手",
+  "version": "1.0.0",
+  "description": "解析多格式校招与实习通知，建立可追溯机会卡，完成去重、冲突检查、截止预警和投递行动排序。",
+  "homepage": "",
+  "keywords": ["skills", "校园招聘", "实习", "宣讲会", "双选会", "投递台账"],
+  "update_at": 1784563200000
+}

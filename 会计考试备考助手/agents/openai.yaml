@@ -1,0 +1,6 @@
+interface:
+  display_name: "会计考试备考助手"
+  short_description: "自动整理Word/PDF资料，并用证据链、计算验算和错因账簿备考会计考试"
+  default_prompt: "使用 $accounting-exam-coach 整理我上传的会计资料并生成可溯源复习计划。"
+policy:
+  allow_implicit_invocation: true

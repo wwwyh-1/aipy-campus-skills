@@ -1,0 +1,4 @@
+interface:
+  default_prompt: "使用 $kaoyan-english-coach 处理用户的考研英语任务。首次欢迎和去重规则以 SKILL.md 为唯一依据。"
+  display_name: 考研英语助手
+  short_description: 串联句法、阅读证据、作文改写与错因画像的闭环备考助手

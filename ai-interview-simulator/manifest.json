@@ -1,0 +1,9 @@
+{
+  "name": "ai-interview-simulator",
+  "display_name": "AI面试模拟助手",
+  "version": "1.0.0",
+  "description": "解析简历与岗位JD，连续模拟技术面、项目面和HR面，并提供证据化评分与训练处方。",
+  "homepage": "",
+  "keywords": ["skills", "面试模拟", "技术面", "项目面", "HR面", "简历解析"],
+  "update_at": 1784649600000
+}

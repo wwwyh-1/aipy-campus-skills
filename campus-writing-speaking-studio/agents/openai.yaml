@@ -1,0 +1,6 @@
+interface:
+  display_name: "校园文书与演讲助手"
+  short_description: "校园文书生成、材料解析、听众建模、一致性审计与口才训练"
+  default_prompt: "请使用 $campus-writing-speaking-studio 解析我的材料，生成合适的校园文书或演讲稿，并给出表达训练方案。"
+policy:
+  allow_implicit_invocation: true

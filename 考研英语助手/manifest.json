@@ -1,0 +1,12 @@
+{
+  "name": "kaoyan-english-coach",
+  "display_name": "考研英语助手",
+  "version": "1.0.6",
+  "description": "考研英语一、英语二的证据链学习教练。串联句法、阅读证据、作文改写与错因画像的闭环备考助手。",
+  "homepage": "",
+  "keywords": [
+    "skills",
+    "官方精选"
+  ],
+  "update_at": 1784534154827
+}

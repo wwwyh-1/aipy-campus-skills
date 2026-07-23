@@ -1,0 +1,4 @@
+interface:
+  display_name: "普通话口语训练助手"
+  short_description: "用声纹错音图谱、对立组训练和语流复测提升普通话口语表现"
+  default_prompt: "使用 $putonghua-speaking-coach 处理用户的普通话口语训练任务。首次欢迎和去重规则以 SKILL.md 为唯一依据。"

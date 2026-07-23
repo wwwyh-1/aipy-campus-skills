@@ -1,0 +1,9 @@
+{
+  "name": "postgraduate-recommendation-materials",
+  "display_name": "保研材料助手",
+  "version": "1.0.0",
+  "description": "从多格式材料取证，建立经历星图并生成个人陈述、夏令营材料、研究计划和导师联系邮件，附跨文书一致性审校。",
+  "homepage": "",
+  "keywords": ["skills", "官方精选"],
+  "update_at": 1784649600000
+}

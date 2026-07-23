@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI面试模拟助手"
+  short_description: "基于岗位和简历开展连续多轮面试、证据评分与个性化强化训练"
+  default_prompt: "请根据我的目标岗位和简历，启动技术面、项目面与HR面的连续模拟，并在结束后评分和给出改进方案。"
